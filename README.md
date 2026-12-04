@@ -226,6 +226,7 @@
 | [0037-sudoku-solver](https://github.com/makodetushar02-oss/Leet-code/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/makodetushar02-oss/Leet-code/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/makodetushar02-oss/Leet-code/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/makodetushar02-oss/Leet-code/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/makodetushar02-oss/Leet-code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/makodetushar02-oss/Leet-code/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/makodetushar02-oss/Leet-code/tree/master/0169-majority-element) |
@@ -371,6 +372,7 @@
 | [0020-valid-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0032-longest-valid-parentheses) |
+| [0076-minimum-window-substring](https://github.com/makodetushar02-oss/Leet-code/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/makodetushar02-oss/Leet-code/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/makodetushar02-oss/Leet-code/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/makodetushar02-oss/Leet-code/tree/master/0242-valid-anagram) |
@@ -707,6 +709,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/makodetushar02-oss/Leet-code/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/makodetushar02-oss/Leet-code/tree/master/0076-minimum-window-substring) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/makodetushar02-oss/Leet-code/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/makodetushar02-oss/Leet-code/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/makodetushar02-oss/Leet-code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
