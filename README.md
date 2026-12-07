@@ -52,6 +52,7 @@
 | [0724-find-pivot-index](https://github.com/makodetushar02-oss/Leet-code/tree/master/0724-find-pivot-index) |
 | [0832-flipping-an-image](https://github.com/makodetushar02-oss/Leet-code/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/makodetushar02-oss/Leet-code/tree/master/0835-image-overlap) |
+| [0860-lemonade-change](https://github.com/makodetushar02-oss/Leet-code/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/makodetushar02-oss/Leet-code/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/makodetushar02-oss/Leet-code/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/makodetushar02-oss/Leet-code/tree/master/0912-sort-an-array) |
@@ -588,6 +589,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0409-longest-palindrome](https://github.com/makodetushar02-oss/Leet-code/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0678-valid-parenthesis-string) |
+| [0860-lemonade-change](https://github.com/makodetushar02-oss/Leet-code/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/makodetushar02-oss/Leet-code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1386-cinema-seat-allocation](https://github.com/makodetushar02-oss/Leet-code/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/makodetushar02-oss/Leet-code/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
