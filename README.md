@@ -81,6 +81,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/makodetushar02-oss/Leet-code/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/makodetushar02-oss/Leet-code/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1748-sum-of-unique-elements](https://github.com/makodetushar02-oss/Leet-code/tree/master/1748-sum-of-unique-elements) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/makodetushar02-oss/Leet-code/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/makodetushar02-oss/Leet-code/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1872-stone-game-viii](https://github.com/makodetushar02-oss/Leet-code/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/makodetushar02-oss/Leet-code/tree/master/1882-process-tasks-using-servers) |
