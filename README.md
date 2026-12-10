@@ -811,6 +811,7 @@
 | [0437-path-sum-iii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/makodetushar02-oss/Leet-code/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/makodetushar02-oss/Leet-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/makodetushar02-oss/Leet-code/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/makodetushar02-oss/Leet-code/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -835,6 +836,7 @@
 | [0437-path-sum-iii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/makodetushar02-oss/Leet-code/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0543-diameter-of-binary-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/makodetushar02-oss/Leet-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/makodetushar02-oss/Leet-code/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Stack
@@ -973,6 +975,7 @@
 | [0098-validate-binary-search-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0098-validate-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/makodetushar02-oss/Leet-code/tree/master/0450-delete-node-in-a-bst) |
+| [0700-search-in-a-binary-search-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/makodetushar02-oss/Leet-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
