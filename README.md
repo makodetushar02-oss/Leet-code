@@ -801,6 +801,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/makodetushar02-oss/Leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/makodetushar02-oss/Leet-code/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/makodetushar02-oss/Leet-code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/makodetushar02-oss/Leet-code/tree/master/0169-majority-element) |
@@ -904,6 +905,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/makodetushar02-oss/Leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/makodetushar02-oss/Leet-code/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/makodetushar02-oss/Leet-code/tree/master/0692-top-k-frequent-words) |
 | [0912-sort-an-array](https://github.com/makodetushar02-oss/Leet-code/tree/master/0912-sort-an-array) |
@@ -916,6 +918,7 @@
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/makodetushar02-oss/Leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [0912-sort-an-array](https://github.com/makodetushar02-oss/Leet-code/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -960,6 +963,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/makodetushar02-oss/Leet-code/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/makodetushar02-oss/Leet-code/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/makodetushar02-oss/Leet-code/tree/master/0025-reverse-nodes-in-k-group) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/makodetushar02-oss/Leet-code/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
@@ -1103,4 +1107,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/makodetushar02-oss/Leet-code/tree/master/0973-k-closest-points-to-origin) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/makodetushar02-oss/Leet-code/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
