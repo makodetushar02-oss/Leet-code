@@ -98,6 +98,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/makodetushar02-oss/Leet-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/makodetushar02-oss/Leet-code/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/makodetushar02-oss/Leet-code/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/makodetushar02-oss/Leet-code/tree/master/2104-sum-of-subarray-ranges) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/makodetushar02-oss/Leet-code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/makodetushar02-oss/Leet-code/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/makodetushar02-oss/Leet-code/tree/master/2256-minimum-average-difference) |
@@ -910,6 +911,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/makodetushar02-oss/Leet-code/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/makodetushar02-oss/Leet-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/makodetushar02-oss/Leet-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -919,6 +921,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/makodetushar02-oss/Leet-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/makodetushar02-oss/Leet-code/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/makodetushar02-oss/Leet-code/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/makodetushar02-oss/Leet-code/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/makodetushar02-oss/Leet-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Geometry
 |  |
