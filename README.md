@@ -174,6 +174,7 @@
 | [0263-ugly-number](https://github.com/makodetushar02-oss/Leet-code/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/makodetushar02-oss/Leet-code/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/makodetushar02-oss/Leet-code/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/makodetushar02-oss/Leet-code/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/makodetushar02-oss/Leet-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/makodetushar02-oss/Leet-code/tree/master/0486-predict-the-winner) |
@@ -824,6 +825,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/makodetushar02-oss/Leet-code/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/makodetushar02-oss/Leet-code/tree/master/0319-bulb-switcher) |
 ## Impartial Game
 |  |
 | ------- |
