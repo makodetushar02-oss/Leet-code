@@ -179,6 +179,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/makodetushar02-oss/Leet-code/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/makodetushar02-oss/Leet-code/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/makodetushar02-oss/Leet-code/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/makodetushar02-oss/Leet-code/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/makodetushar02-oss/Leet-code/tree/master/0973-k-closest-points-to-origin) |
@@ -371,6 +372,7 @@
 | [0268-missing-number](https://github.com/makodetushar02-oss/Leet-code/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/makodetushar02-oss/Leet-code/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/makodetushar02-oss/Leet-code/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0832-flipping-an-image](https://github.com/makodetushar02-oss/Leet-code/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/makodetushar02-oss/Leet-code/tree/master/1386-cinema-seat-allocation) |
 | [2351-first-letter-to-appear-twice](https://github.com/makodetushar02-oss/Leet-code/tree/master/2351-first-letter-to-appear-twice) |
@@ -710,6 +712,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/makodetushar02-oss/Leet-code/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/makodetushar02-oss/Leet-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/makodetushar02-oss/Leet-code/tree/master/0841-keys-and-rooms) |
@@ -735,6 +738,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0226-invert-binary-tree](https://github.com/makodetushar02-oss/Leet-code/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/makodetushar02-oss/Leet-code/tree/master/0733-flood-fill) |
 | [0797-all-paths-from-source-to-target](https://github.com/makodetushar02-oss/Leet-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/makodetushar02-oss/Leet-code/tree/master/0841-keys-and-rooms) |
