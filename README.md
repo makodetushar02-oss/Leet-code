@@ -342,6 +342,7 @@
 | [0015-3sum](https://github.com/makodetushar02-oss/Leet-code/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/makodetushar02-oss/Leet-code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/makodetushar02-oss/Leet-code/tree/master/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0042-trapping-rain-water](https://github.com/makodetushar02-oss/Leet-code/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/makodetushar02-oss/Leet-code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/makodetushar02-oss/Leet-code/tree/master/0088-merge-sorted-array) |
@@ -415,6 +416,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/makodetushar02-oss/Leet-code/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0022-generate-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/makodetushar02-oss/Leet-code/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/makodetushar02-oss/Leet-code/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/makodetushar02-oss/Leet-code/tree/master/0115-distinct-subsequences) |
@@ -481,6 +483,7 @@
 ## String Matching
 |  |
 | ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0796-rotate-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0796-rotate-string) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/makodetushar02-oss/Leet-code/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2301-match-substring-after-replacement](https://github.com/makodetushar02-oss/Leet-code/tree/master/2301-match-substring-after-replacement) |
@@ -1171,4 +1174,16 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/makodetushar02-oss/Leet-code/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
