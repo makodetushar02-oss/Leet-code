@@ -56,6 +56,7 @@
 | [0704-binary-search](https://github.com/makodetushar02-oss/Leet-code/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/makodetushar02-oss/Leet-code/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/makodetushar02-oss/Leet-code/tree/master/0733-flood-fill) |
+| [0746-min-cost-climbing-stairs](https://github.com/makodetushar02-oss/Leet-code/tree/master/0746-min-cost-climbing-stairs) |
 | [0832-flipping-an-image](https://github.com/makodetushar02-oss/Leet-code/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/makodetushar02-oss/Leet-code/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/makodetushar02-oss/Leet-code/tree/master/0860-lemonade-change) |
@@ -554,6 +555,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0486-predict-the-winner](https://github.com/makodetushar02-oss/Leet-code/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/makodetushar02-oss/Leet-code/tree/master/0678-valid-parenthesis-string) |
+| [0746-min-cost-climbing-stairs](https://github.com/makodetushar02-oss/Leet-code/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/makodetushar02-oss/Leet-code/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/makodetushar02-oss/Leet-code/tree/master/1140-stone-game-ii) |
