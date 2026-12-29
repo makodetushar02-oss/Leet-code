@@ -1,19 +1,13 @@
 class Solution {
-    public int climbStairs(int n) {
-        if(n == 1){
-            return 1;
+    private int solve(int n,Integer[] dp){
+        if(n <= 3){
+            return n;
         }
-        if(n == 2){
-            return 2;
-        }
-        int prev1 = 2;
-        int prev2 = 1;
-        int currentWay = 0;
-        for(int i= 3; i<= n; i++){
-            currentWay = prev1 + prev2 ;
-            prev2 = prev1;
-            prev1 = currentWay ;
-        }
-        return currentWay ;
+        if(dp[n] != null) return dp[n];
+        return dp[n] = solve(n-1,dp) + solve(n-2,dp);
+    }
+    public int climbStairs(int n) { 
+        Integer dp[] = new Integer[n+1];
+       return solve(n,dp);
     }
 }
